@@ -1,0 +1,7 @@
+label,type,PL_x_col,PL_y_row,PL_array_index_row,PL_array_index_col,PL_value
+A,peak,12.92,14.25,14,13,1769.7
+B,peak,24.04,13.8,14,24,1780.7
+C,peak,32.33,17.44,17,32,1806.8
+D,valley,14.52,17.51,18,15,1743.7
+E,valley,17.74,7.46,7,18,1822.3
+F,valley,31.01,11.55,12,31,1676.3
